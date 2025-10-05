@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Sports Dugout - $1,000 Cash Referral Contest</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #1a202c 0%, #2d3748 25%, #4a5568 75%, #718096 100%);
+        }
+        .pulse-gold {
+            animation: pulse-gold 2s ease-in-out infinite;
+        }
+        @keyframes pulse-gold {
+            0%, 100% { box-shadow: 0 0 20px #FFD700; }
+            50% { box-shadow: 0 0 40px #FFD700, 0 0 60px #FFA500; }
+        }
+        .money-glow {
+            animation: money-glow 3s ease-in-out infinite alternate;
+        }
+        @keyframes money-glow {
+            from { box-shadow: 0 0 30px #10B981, 0 0 60px #059669; }
+            to { box-shadow: 0 0 50px #10B981, 0 0 100px #059669; }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+    <!-- Contest Alert Header -->
+    <div class="bg-gradient-to-r from-green-500 to-emerald-600 text-white text-center py-3 font-bold text-lg pulse-gold">
+        💰 $1,000 CASH CONTEST - First to 1,000 Paying Referrals Wins! 💰
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-black/50"></div>
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <div class="mb-8">
+                <div class="w-32 h-32 mx-auto mb-6 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-full flex items-center justify-center pulse-gold">
+                    <i class="fas fa-baseball-ball text-4xl text-white"></i>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-black mb-4">
+                    <span class="bg-gradient-to-r from-yellow-400 to-orange-500 bg-clip-text text-transparent">THE SPORTS</span><br>
+                    <span class="bg-gradient-to-r from-orange-500 to-red-500 bg-clip-text text-transparent">DUGOUT</span>
+                </h1>
+                <h2 class="text-2xl md:text-4xl font-bold mb-6 text-gray-300">
+                    The Future of Sports Betting is Here
+                </h2>
+                <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto text-gray-400">
+                    Revolutionary crypto-powered sports betting platform with AI predictions, 
+                    live streaming, and the most advanced features ever built.
+                </p>
+            </div>
+
+            <!-- $1,000 Contest Highlight -->
+            <div class="max-w-lg mx-auto bg-gradient-to-r from-green-500/20 to-emerald-600/20 backdrop-blur-lg rounded-2xl p-8 mb-8 border-2 border-green-400 money-glow">
+                <div class="text-6xl mb-4">💵</div>
+                <h3 class="text-4xl font-black text-green-400 mb-2">$1,000 CASH PRIZE</h3>
+                <p class="text-xl text-gray-300 mb-4">First person to get 1,000 valid paying referrals wins cold hard cash!</p>
+                
+                <!-- Enhanced Contest Rules -->
+                <div class="bg-gray-800/50 rounded-lg p-4 mb-4">
+                    <div class="text-sm text-gray-400 mb-3">Contest Rules:</div>
+                    <ul class="text-sm text-gray-300 text-left space-y-2">
+                        <li class="flex items-start">
+                            <span class="text-green-400 mr-2">✅</span>
+                            Each referral must sign up with valid email
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-400 mr-2">✅</span>
+                            <strong class="text-yellow-400">Referral must deposit minimum $10 to count</strong>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-400 mr-2">✅</span>
+                            No fake accounts or bots (we verify everything)
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-400 mr-2">✅</span>
+                            Winner gets $1,000 via PayPal, Venmo, or crypto
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-400 mr-2">✅</span>
+                            Contest ends when first person hits 1,000 or Mar 31st
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="text-2xl font-bold text-yellow-400">
+                    Current Leader: <span id="currentLeader">47 valid referrals</span>
+                </div>
+            </div>
+
+            <!-- Early Access Form -->
+            <div class="max-w-md mx-auto bg-white/10 backdrop-blur-lg rounded-2xl p-8 mb-8">
+                <h3 class="text-2xl font-bold mb-4 text-yellow-400">Join the Contest</h3>
+                <form id="earlyAccessForm" class="space-y-4">
+                    <input type="email" id="email" placeholder="Enter your email" required
+                           class="w-full px-4 py-3 bg-gray-800 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:border-yellow-400 focus:outline-none text-base">
+                    <input type="text" id="phone" placeholder="Phone number (optional)"
+                           class="w-full px-4 py-3 bg-gray-800 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:border-yellow-400 focus:outline-none text-base">
+                    <input type="text" id="referredBy" placeholder="Referred by (username/code)"
+                           class="w-full px-4 py-3 bg-gray-800 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:border-yellow-400 focus:outline-none text-base">
+                    <button type="submit" class="w-full bg-gradient-to-r from-yellow-400 to-orange-500 text-black font-bold py-4 rounded-lg hover:shadow-2xl transition-all duration-300 transform hover:scale-105">
+                        JOIN THE REVOLUTION
+                    </button>
+                </form>
+                <p class="text-sm text-gray-400 mt-4">
+                    🎁 Get your referral link instantly + $5 signup bonus
+                </p>
+            </div>
+
+            <!-- Social Proof Counter -->
+            <div class="grid grid-cols-3 gap-6 max-w-lg mx-auto mb-8">
+                <div class="text-center">
+                    <div id="memberCount" class="text-3xl font-bold text-yellow-400">1,247</div>
+                    <div class="text-sm text-gray-400">Contest Entries</div>
+                </div>
+                <div class="text-center">
+                    <div id="validReferrals" class="text-3xl font-bold text-green-400">156</div>
+                    <div class="text-sm text-gray-400">Valid Referrals</div>
+                </div>
+                <div class="text-center">
+                    <div id="daysLeft" class="text-3xl font-bold text-red-400">87</div>
+                    <div class="text-sm text-gray-400">Days Left</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="fixed inset-0 bg-black/90 flex items-center justify-center z-50 hidden">
+        <div class="bg-gray-800 rounded-2xl p-8 max-w-md mx-4 text-center border-2 border-green-400">
+            <div class="text-6xl mb-4">🎉</div>
+            <h3 class="text-2xl font-bold text-green-400 mb-4">You're In the Contest!</h3>
+            <p class="text-gray-300 mb-6">Your referral link is ready! Get 1,000 people to deposit $10+ and win $1,000 cash.</p>
+            
+            <div class="bg-gray-700 rounded-lg p-4 mb-6">
+                <div class="text-sm text-gray-400 mb-2">Your referral link:</div>
+                <div class="flex items-center space-x-2">
+                    <input type="text" id="userReferralLink" value="thesportsdugout.com/ref/USER123" readonly
+                           class="flex-1 px-3 py-2 bg-gray-600 border border-gray-500 rounded text-white text-sm">
+                    <button onclick="copyUserLink()" class="bg-green-500 text-white px-4 py-2 rounded font-bold text-sm">
+                        COPY
+                    </button>
+                </div>
+            </div>
+            
+            <button onclick="closeModal()" class="bg-yellow-500 text-black px-6 py-3 rounded-lg font-bold">
+                START SHARING!
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Animated counters
+        let memberCount = 1247;
+        let validReferrals = 156;
+        let currentLeader = 47;
+
+        function updateCounters() {
+            if (Math.random() > 0.4) {
+                memberCount += Math.floor(Math.random() * 2) + 1;
+                document.getElementById('memberCount').textContent = memberCount.toLocaleString();
+            }
+            
+            if (Math.random() > 0.8) {
+                validReferrals += Math.floor(Math.random() * 2);
+                document.getElementById('validReferrals').textContent = validReferrals;
+            }
+            
+            if (Math.random() > 0.9) {
+                currentLeader += Math.floor(Math.random() * 1) + 1;
+                document.getElementById('currentLeader').textContent = `${currentLeader} valid referrals`;
+            }
+            
+            setTimeout(updateCounters, 20000);
+        }
+
+        // Form submission
+        document.getElementById('earlyAccessForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const referredBy = document.getElementById('referredBy').value;
+            
+            // Generate unique referral code
+            const userCode = 'TSD' + Math.random().toString(36).substr(2, 6).toUpperCase();
+            document.getElementById('userReferralLink').value = `thesportsdugout.com/ref/${userCode}`;
+            
+            // Show success modal with referral link
+            document.getElementById('successModal').classList.remove('hidden');
+            
+            // Reset form
+            this.reset();
+        });
+
+        function closeModal() {
+            document.getElementById('successModal').classList.add('hidden');
+        }
+
+        function copyUserLink() {
+            const link = document.getElementById('userReferralLink');
+            link.select();
+            document.execCommand('copy');
+            
+            const button = event.target;
+            button.textContent = 'COPIED!';
+            button.style.backgroundColor = '#10B981';
+            
+            setTimeout(() => {
+                button.textContent = 'COPY';
+                button.style.backgroundColor = '#22C55E';
+            }, 2000);
+        }
+
+        // Start animations
+        updateCounters();
+    </script>
+</body>
+</html>
